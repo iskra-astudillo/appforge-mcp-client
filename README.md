@@ -14,13 +14,13 @@ This repository holds small, working examples for the hosted **AppForge** MCP se
 
 | Tool | What it does |
 |---|---|
-| `appbuilder_plans` | Returns each plan with its USD price, billing period and access status. Same data as the pricing page. Pricing: {"unit": "call", "price_usd": 0, "free_quota": " |
-| `appbuilder_about` | What AppBuilderAI does and what is free Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing is published |
-| `appbuilder_pricing` | Where prices live and what costs nothing Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing is publishe |
+| `appbuilder_plans` | Returns each plan with its USD price, billing period and access status. Same data as the pricing page. |
+| `appbuilder_about` | What AppBuilderAI does and what is free. |
+| `appbuilder_pricing` | Where prices live and what costs nothing. |
 | `usage_get` | Usage for the calling key (last 30 days) |
 | `get_company_info` | What this company sells, who it is for, and every agent/API entry point. No account needed. |
 | `list_pricing` | Current plans and prices in USD: plan, interval, amount_usd, currency, what_you_get. No account needed. |
-| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. Where the site supports it the URL is a Stripe-hosted Checkout session (created unpaid; a human  |
+| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. |
 | `search_site` | Find pages on this site by keyword; returns url, title and summary. |
 
 ## Try it
